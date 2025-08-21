@@ -1,0 +1,17 @@
+{
+  "name": "随机提示音 - 专注统计工具",
+  "short_name": "专注计时",
+  "description": "一个带有随机提示音的科学专注和高效工作工具。",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "icons": [
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
